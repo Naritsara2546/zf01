@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Cherry Flower Shop</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+  body {
+    background-color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  h1 {
+    color: #b11226;
+    font-weight: 700;
+  }
+
+  h3 {
+    color: #8b0f1f;
+    margin-top: 40px;
+  }
+
+  .product-card {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+    background: #fff;
+  }
+
+  .product-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .product-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* กล่องราคา */
+  .price-box {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    background-color: #b11226;
+    color: #fff;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  /* ปุ่มสั่งซื้อ */
+  .btn-cherry {
+    background-color: #b11226;
+    color: #fff;
+    border-radius: 30px;
+    padding: 12px 40px;
+    font-size: 1.1rem;
+  }
+
+  .btn-cherry:hover {
+    background-color: #8b0f1f;
+    color: #fff;
+  }
+
+  .note {
+    color: #888;
+    font-size: 0.95rem;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container py-5">
+
+  <h1 class="text-center mb-2">🍒 Cherry Flower Shop</h1>
+  <p class="text-center note mb-5">
+    เลือกชมดอกไม้ | ราคาชัดเจน | สั่งซื้อผ่าน Instagram
+  </p>
+
+  <!-- 🌻 ดอกทานตะวัน -->
+  <h3>🌻 ดอกทานตะวัน</h3>
+  <div class="row g-4 mt-2">
+
+    <div class="col-6 col-md-4">
+      <div class="product-card">
+        <img src="images/sunflower/s1.jpg">
+        <div class="price-box">฿1,290</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4">
+      <div class="product-card">
+        <img src="images/sunflower/s2.jpg">
+        <div class="price-box">฿1,590</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4">
+      <div class="product-card">
+        <img src="images/sunflower/s3.jpg">
+        <div class="price-box">฿1,890</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 🌹 ดอกกุหลาบกลิสเตอร์ -->
+  <h3>🌹 ดอกกุหลาบกลิสเตอร์</h3>
+  <div class="row g-4 mt-2">
+
+    <div class="col-6 col-md-4">
+      <div class="product-card">
+        <img src="images/rose-glitter/r1.jpg">
+        <div class="price-box">฿2,290</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4">
+      <div class="product-card">
+        <img src="images/rose-glitter/r2.jpg">
+        <div class="price-box">฿2,590</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4">
+      <div class="product-card">
+        <img src="images/rose-glitter/r3.jpg">
+        <div class="price-box">฿2,990</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ปุ่มไป IG -->
+  <div class="text-center mt-5">
+    <a href="https://www.instagram.com/ชื่อไอจีร้านคุณ"
+       target="_blank"
+       class="btn btn-cherry">
+      📩 สั่งซื้อผ่าน Instagram
+    </a>
+  </div>
+
+</div>
+
+</body>
+</html>
